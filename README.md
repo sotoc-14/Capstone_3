@@ -61,4 +61,4 @@ The book analysis covers the 90 titles matched to the supplied author list. It e
 
 ## Video Walkthrough
 
-[Watch my 10-minute Power BI walkthrough](TEMP_LINK)
+[Watch my 10-minute Power BI walkthrough]([TEMP_LINK](https://drive.google.com/file/d/1vGXtsmlDhInxBSBfIUwklzD-GU8jgGKL/view?usp=sharing))
